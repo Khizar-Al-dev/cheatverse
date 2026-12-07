@@ -5876,5 +5876,845 @@
   "verified": true,
   "version": "PS5 / Xbox Series X|S",
   "xboxCombo": null
+ },
+ {
+  "category": "health_armor",
+  "description": "Immune to fall damage.",
+  "dpadCombo": "Down, Up, Up, Up, Up, Up, Up, Up, Down",
+  "gameId": "gta-6",
+  "id": "vi-no-fall-damage",
+  "keyboardCode": null,
+  "name": "No Fall Damage",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Survive a freefall from 40 feet 20 times",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "gameplay",
+  "description": "Adds a parachute to your loadout.",
+  "dpadCombo": "Right, Up, Left, Up, Right, Up, Left, Up, Right",
+  "gameId": "gta-6",
+  "id": "vi-parachute",
+  "keyboardCode": null,
+  "name": "Parachute",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 50 skydives or BASE jumps from 300 feet or higher",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Fully repairs your current vehicle.",
+  "dpadCombo": "Right, Down, Down, Right, Down, Right, Right, Down",
+  "gameId": "gta-6",
+  "id": "vi-repair-vehicle",
+  "keyboardCode": null,
+  "name": "Repair Vehicle",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Finish 1st in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Nitrous and fuel never run out.",
+  "dpadCombo": "Right, Down, Down, Right, Down, Right, Right, Left",
+  "gameId": "gta-6",
+  "id": "vi-unlimited-nitrous",
+  "keyboardCode": null,
+  "name": "Unlimited Nitrous",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 50 stunt jumps",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weapons",
+  "description": "Adds all explosive weapons to your loadout with full ammo.",
+  "dpadCombo": "Right, Up, Left, Up, Right, Up, Left, Up, Left",
+  "gameId": "gta-6",
+  "id": "vi-all-explosive-weapons",
+  "keyboardCode": null,
+  "name": "All Explosive Weapons",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Throw 100 grenades",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weapons",
+  "description": "All ammo is incendiary.",
+  "dpadCombo": "Down, Up, Right, Down, Left, Down, Up, Right, Down, Down",
+  "gameId": "gta-6",
+  "id": "vi-incendiary-ammo",
+  "keyboardCode": null,
+  "name": "Incendiary Ammo",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Burn 100 enemies with fire damage",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weapons",
+  "description": "Bottles explode when damaged.",
+  "dpadCombo": "Down, Up, Left, Left, Right, Down, Down, Up, Left",
+  "gameId": "gta-6",
+  "id": "vi-exploding-bottles",
+  "keyboardCode": null,
+  "name": "Exploding Bottles",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Throw 100 Molotov cocktails",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weapons",
+  "description": "Adds a Mason & Keen Shortstraw that fires explosive shells.",
+  "dpadCombo": "Down, Up, Right, Down, Left, Down, Up, Right, Down, Left",
+  "gameId": "gta-6",
+  "id": "vi-explosive-shotgun",
+  "keyboardCode": null,
+  "name": "Explosive Shotgun",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Hit 100 enemies with explosive damage",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weapons",
+  "description": "Adds a Hauners H-AT to your loadout.",
+  "dpadCombo": "Right, Up, Left, Up, Right, Up, Left, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-hauners-h-at",
+  "keyboardCode": null,
+  "name": "Hauners H-AT",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Blow up 100 vehicles",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns an Interstate Ambulance.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Right, Right",
+  "gameId": "gta-6",
+  "id": "vi-interstate-ambulance",
+  "keyboardCode": null,
+  "name": "Interstate Ambulance",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Discover the Interstate Ambulance in the Progress menu",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns an Airboat 09.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Down, Up, Right",
+  "gameId": "gta-6",
+  "id": "vi-airboat-09",
+  "keyboardCode": null,
+  "name": "Airboat 09",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 survival challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Bravado Banshee.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Up, Left",
+  "gameId": "gta-6",
+  "id": "vi-bravado-banshee",
+  "keyboardCode": null,
+  "name": "Bravado Banshee",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all combat challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Tuff BMX.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Left, Up, Right",
+  "gameId": "gta-6",
+  "id": "vi-tuff-bmx",
+  "keyboardCode": null,
+  "name": "Tuff BMX",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 fitness challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Nagasaki Carbon RS.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Left, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-nagasaki-carbon-rs",
+  "keyboardCode": null,
+  "name": "Nagasaki Carbon RS",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all exploration challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a '65 Vapid Dominator.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Left, Right",
+  "gameId": "gta-6",
+  "id": "vi-65-vapid-dominator",
+  "keyboardCode": null,
+  "name": "'65 Vapid Dominator",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all fitness challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Progen Emerus.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Up, Right",
+  "gameId": "gta-6",
+  "id": "vi-progen-emerus",
+  "keyboardCode": null,
+  "name": "Progen Emerus",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all vehicle challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns an Inflatable Flamingo.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Down, Up, Down",
+  "gameId": "gta-6",
+  "id": "vi-inflatable-flamingo",
+  "keyboardCode": null,
+  "name": "Inflatable Flamingo",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Destroy 50 cocaine flamingos",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Vapid Stanier G2 Taxi.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Right, Left",
+  "gameId": "gta-6",
+  "id": "vi-vapid-stanier-g2-taxi",
+  "keyboardCode": null,
+  "name": "Vapid Stanier G2 Taxi",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 sports challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Hauners P-996 Lazer fighter jet.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Up, Up, Down",
+  "gameId": "gta-6",
+  "id": "vi-hauners-p-996-lazer",
+  "keyboardCode": null,
+  "name": "Hauners P-996 Lazer",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete every challenge in the game",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Lapwing Mallard.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Up, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-lapwing-mallard",
+  "keyboardCode": null,
+  "name": "Lapwing Mallard",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 vehicle challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Brimstone Golfer.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Up, Down",
+  "gameId": "gta-6",
+  "id": "vi-brimstone-golfer",
+  "keyboardCode": null,
+  "name": "Brimstone Golfer",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all sports challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Hauners Rhino Tank.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Left, Up",
+  "gameId": "gta-6",
+  "id": "vi-hauners-rhino-tank",
+  "keyboardCode": null,
+  "name": "Hauners Rhino Tank",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all survival challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Maibatsu Sanchez.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Left, Right, Up",
+  "gameId": "gta-6",
+  "id": "vi-maibatsu-sanchez",
+  "keyboardCode": null,
+  "name": "Maibatsu Sanchez",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 criminal challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Nagasaki Sea Sparrow.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Up, Up, Right",
+  "gameId": "gta-6",
+  "id": "vi-nagasaki-sea-sparrow",
+  "keyboardCode": null,
+  "name": "Nagasaki Sea Sparrow",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 exploration challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Speeder 700 GT.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Down, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-speeder-700-gt",
+  "keyboardCode": null,
+  "name": "Speeder 700 GT",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 5 combat challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Truffade Thrax.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Right, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-truffade-thrax",
+  "keyboardCode": null,
+  "name": "Truffade Thrax",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all shopping challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "vehicles",
+  "description": "Spawns a Western Zombie Bobber.",
+  "dpadCombo": "Left, Up, Right, Down, Left, Left, Up, Down",
+  "gameId": "gta-6",
+  "id": "vi-western-zombie-bobber",
+  "keyboardCode": null,
+  "name": "Western Zombie Bobber",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete all criminal challenges",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weather",
+  "description": "Moves the time of day forward.",
+  "dpadCombo": "Down, Right, Up, Down, Right, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-move-time-forward",
+  "keyboardCode": null,
+  "name": "Move Time Forward",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Find 10 collectible watches",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "weather",
+  "description": "Pauses the time of day.",
+  "dpadCombo": "Down, Right, Up, Down, Right, Up, Left",
+  "gameId": "gta-6",
+  "id": "vi-pause-time-of-day",
+  "keyboardCode": null,
+  "name": "Pause Time of Day",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Find 20 collectible watches",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a golden filter with a widescreen aspect ratio.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Up",
+  "gameId": "gta-6",
+  "id": "vi-golden-hour",
+  "keyboardCode": null,
+  "name": "Golden Hour",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Spend 4 hours holding hands",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Turns the world white with sparkling highlights.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Right",
+  "gameId": "gta-6",
+  "id": "vi-powdered-sugar",
+  "keyboardCode": null,
+  "name": "Powdered Sugar",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Scan all space debris with WAiNK",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a pinhole camera filter.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Down",
+  "gameId": "gta-6",
+  "id": "vi-pinhole",
+  "keyboardCode": null,
+  "name": "Pinhole",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 25 gang operations with your partner",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies neon highlights to the world.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Left",
+  "gameId": "gta-6",
+  "id": "vi-neon-jungle",
+  "keyboardCode": null,
+  "name": "Neon Jungle",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Find all 16 Girlypop vehicles",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a black-and-white CRT TV filter.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Up",
+  "gameId": "gta-6",
+  "id": "vi-yesteryear",
+  "keyboardCode": null,
+  "name": "Yesteryear",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Discover the Ridgway",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a distortion filter.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Up",
+  "gameId": "gta-6",
+  "id": "vi-migraine",
+  "keyboardCode": null,
+  "name": "Migraine",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Survive 6 minutes at a 6-star wanted level",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Changes the world to purple and yellow.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Down",
+  "gameId": "gta-6",
+  "id": "vi-bubblegum",
+  "keyboardCode": null,
+  "name": "Bubblegum",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Find all 24 Vice City Flamingos collectible cards",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies motion blur and increases the movement speed of the clouds.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Left",
+  "gameId": "gta-6",
+  "id": "vi-fast-forward",
+  "keyboardCode": null,
+  "name": "Fast Forward",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Complete 50 meditations",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a fisheye filter.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Up",
+  "gameId": "gta-6",
+  "id": "vi-fisheye",
+  "keyboardCode": null,
+  "name": "Fisheye",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Catch 100 fish",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a pixelated filter.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Down",
+  "gameId": "gta-6",
+  "id": "vi-pixel-art",
+  "keyboardCode": null,
+  "name": "Pixel Art",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Earn $250,000 selling collectibles",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Turns the world red and orange with a heat haze.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Left",
+  "gameId": "gta-6",
+  "id": "vi-hellscape",
+  "keyboardCode": null,
+  "name": "Hellscape",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://gamex.jp/en/gta6/cheats",
+  "unlockRequirement": "Steal 100 police vehicles",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Applies a videotape-style filter.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Down",
+  "gameId": "gta-6",
+  "id": "vi-videotape",
+  "keyboardCode": null,
+  "name": "Videotape",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+  "unlockRequirement": "Complete 50 activities with your partner",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
+ },
+ {
+  "category": "special",
+  "description": "Flips the world upside down and turns it black.",
+  "dpadCombo": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Left",
+  "gameId": "gta-6",
+  "id": "vi-dark-mirror",
+  "keyboardCode": null,
+  "name": "Dark Mirror",
+  "phoneNumber": null,
+  "platforms": [
+   "PS5",
+   "Xbox Series X|S"
+  ],
+  "psCombo": null,
+  "source": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+  "unlockRequirement": "Make $500,000 selling vehicles",
+  "verified": true,
+  "version": "PS5 / Xbox Series X|S",
+  "xboxCombo": null
  }
 ]
